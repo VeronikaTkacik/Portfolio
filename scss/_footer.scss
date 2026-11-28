@@ -1,0 +1,132 @@
+// scss/_footer.scss
+.footer {
+    padding: 80px 0 30px;
+    background-color: $clr-bg;
+    border-top: 1px solid #1a1a1a;
+
+    @media (max-width: 768px) {
+        padding: 60px 0 30px;
+    }
+
+    &__container {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 40px;
+
+        @media (max-width: 768px) {
+            flex-direction: column;
+            gap: 40px;
+        }
+    }
+
+    &__left {
+        max-width: 440px;
+    }
+
+    &__title {
+        font-size: 2.2rem;
+        font-weight: 800;
+        color: $clr-text;
+        letter-spacing: 0.5px;
+        margin-bottom: 1.2rem;
+
+        @media (max-width: 480px) {
+            font-size: 1.8rem;
+        }
+    }
+
+    &__dot {
+        color: $clr-primary;
+    }
+
+    &__desc {
+        color: $clr-text-muted;
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-bottom: 2rem;
+    }
+
+    &__contacts {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    &__contact-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        color: $clr-text-muted;
+        font-size: 0.95rem;
+        transition: $transition;
+
+        i {
+            color: $clr-primary;
+            font-size: 1.1rem;
+        }
+
+        &:hover {
+            color: $clr-primary;
+        }
+    }
+
+    &__right {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 25px;
+
+        @media (max-width: 768px) {
+            align-items: flex-start;
+        }
+    }
+
+    &__socials {
+        display: flex;
+        gap: 18px;
+    }
+
+    &__social-btn {
+        font-size: 1.6rem;
+        color: #ffffff;
+        transition: $transition;
+
+        &:hover {
+            color: $clr-primary;
+            transform: translateY(-2px);
+        }
+    }
+
+    &__nav {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        text-align: right;
+
+        @media (max-width: 768px) {
+            text-align: left;
+        }
+    }
+
+    &__nav-link {
+        color: $clr-text-muted;
+        font-size: 0.9rem;
+        transition: $transition;
+
+        &:hover {
+            color: $clr-primary;
+        }
+    }
+
+    &__bottom {
+        margin-top: 50px;
+        text-align: center;
+    }
+
+    &__copy {
+        color: #555555;
+        font-size: 0.8rem;
+    }
+}

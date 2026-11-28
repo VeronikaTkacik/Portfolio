@@ -1,0 +1,51 @@
+// scss/_components.scss
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 3rem;
+    position: relative;
+    color: $clr-primary;
+
+    @media (max-width: 768px) {
+        font-size: 2rem;
+        margin-bottom: 2.5rem;
+    }
+}
+
+.text-accent {
+    color: $clr-primary;
+    font-weight: bold;
+}
+
+.btn {
+    padding: 10px 45px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-radius: 8px;
+    display: inline-block;
+    transition: $transition;
+    cursor: pointer;
+
+    &--primary {
+        background-color: $clr-primary;
+        color: #000;
+        border: none;
+
+        &:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 245, 0, 0.3);
+        }
+    }
+
+    &--outline {
+        border: 1px solid $clr-primary;
+        color: $clr-primary;
+        background: transparent;
+
+        &:hover {
+            background-color: $clr-primary;
+            color: #000;
+        }
+    }
+}

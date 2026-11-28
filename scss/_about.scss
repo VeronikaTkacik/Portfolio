@@ -1,0 +1,128 @@
+// scss/_about.scss
+.about {
+    padding: 100px 20px;
+
+    @media (max-width: 768px) {
+        padding: 60px 20px;
+    }
+
+    &__wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1.8fr;
+        gap: 60px;
+        align-items: start;
+
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+            gap: 40px;
+            text-align: center;
+        }
+    }
+
+    &__image-col {
+        @media (max-width: 768px) {
+            display: flex;
+            justify-content: center;
+        }
+    }
+
+    &__profile-img {
+        width: 320px;
+        height: 420px;
+        object-fit: cover;
+        border-radius: 4px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        transition: $transition;
+        filter: none;
+
+        @media (max-width: 1024px) {
+            width: 280px;
+            height: 380px;
+        }
+
+        @media (max-width: 480px) {
+            width: 100%;
+            max-width: 280px;
+            height: 360px;
+        }
+    }
+
+    &__intro {
+        font-size: 1.1rem;
+        line-height: 1.7;
+        margin-bottom: 40px;
+        color: $clr-text;
+    }
+
+    &__info-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+            gap: 30px;
+            text-align: left;
+        }
+    }
+}
+
+.info-block {
+    &__title {
+        font-size: 1rem;
+        color: $clr-primary;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        letter-spacing: 1px;
+    }
+}
+
+.info-list {
+    list-style: none;
+
+    li {
+        margin-bottom: 15px;
+        font-size: 0.95rem;
+        color: #ccc;
+    }
+
+    &__date {
+        display: block;
+        font-weight: 700;
+        color: $clr-text;
+        margin-bottom: 3px;
+    }
+}
+
+.lang-item {
+    margin-bottom: 15px;
+
+    &__name {
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+
+    &__level {
+        font-size: 0.8rem;
+        color: $clr-primary;
+        float: right;
+    }
+}
+
+.lang-bar {
+    width: 100%;
+    height: 4px;
+    background: #333;
+    margin-top: 8px;
+    border-radius: 2px;
+
+    &__fill {
+        height: 100%;
+        background: $clr-primary;
+        border-radius: 2px;
+        transition: width 1s ease-in-out;
+    }
+}
