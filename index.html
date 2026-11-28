@@ -1,50 +1,71 @@
 <!doctype html>
-<html lang="uk">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>Veronika Tkachyk | Frontend Developer & Designer</title>
-    <!-- Google Fonts: Inter -->
+
+    <meta
+      name="description"
+      content="Veronika Tkachyk — Junior Frontend Developer and Figma Designer. Explore my projects, technical skills and professional experience."
+    />
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <!-- Font Awesome for Icons -->
+
+    <!-- Font Awesome -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
-    <!-- Devicon for Tech Icons -->
+
+    <!-- Devicon -->
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
     />
-    <!-- AOS Animation Library CSS -->
+
+    <!-- AOS Animation -->
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    <!-- jQuery CDN -->
+
+    <!-- jQuery -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Styles -->
     <link rel="stylesheet" href="scss/main.css" />
+    <link rel="stylesheet" href="cv-button.css" />
   </head>
+
   <body>
+    <!-- HEADER -->
     <header class="header header--mobile-fix">
       <nav class="container nav">
-        <button class="burger" aria-label="Відкрити меню">
+        <button class="burger" type="button" aria-label="Open navigation menu">
           <span class="burger__line"></span>
           <span class="burger__line"></span>
           <span class="burger__line"></span>
         </button>
+
         <ul class="nav__list">
           <li class="nav__item">
             <a href="#about" class="nav__link">About me</a>
           </li>
+
           <li class="nav__item">
             <a href="#skills" class="nav__link">Skills</a>
           </li>
+
           <li class="nav__item">
             <a href="#portfolio" class="nav__link">Portfolio</a>
           </li>
+
           <li class="nav__item">
             <a href="#contacts" class="nav__link">Contacts</a>
           </li>
@@ -53,12 +74,13 @@
     </header>
 
     <main>
-      <!-- Hero Section -->
+      <!-- HERO SECTION -->
       <section class="hero">
         <div class="hero__split-bg">
           <div class="hero__bg-left"></div>
           <div class="hero__bg-right"></div>
         </div>
+
         <div class="container hero__container">
           <div
             class="hero__content"
@@ -69,11 +91,23 @@
               Junior Frontend Developer <br />
               & Figma Designer
             </h1>
+
             <div class="hero__actions">
-              <a href="#portfolio" class="btn btn--primary">View works</a>
-              <a href="#contacts" class="btn btn--outline">Contact me</a>
+              <a href="#portfolio" class="btn btn--primary"> View works </a>
+
+              <a href="#contacts" class="btn btn--outline"> Contact me </a>
+
+              <a
+                href="cv/Veronika_Tkachyk_CV.pdf"
+                class="btn btn--outline btn--cv"
+                download="Veronika_Tkachyk_CV.pdf"
+              >
+                <i class="fa-solid fa-download" aria-hidden="true"></i>
+                Download CV
+              </a>
             </div>
           </div>
+
           <div
             class="hero__image-section"
             data-aos="fade-left"
@@ -81,18 +115,20 @@
             data-aos-delay="200"
           >
             <div class="hero__photo-frame"></div>
+
             <img
               src="img/IMG_0458.jpg"
-              alt="Портрет Вероніки Ткачик"
+              alt="Portrait of Veronika Tkachyk"
               class="hero__photo"
             />
           </div>
         </div>
       </section>
 
-      <!-- About Section -->
+      <!-- ABOUT SECTION -->
       <section id="about" class="about container">
         <h2 class="section-title" data-aos="fade-up">ABOUT ME</h2>
+
         <div class="about__wrapper">
           <div
             class="about__image-col"
@@ -101,8 +137,9 @@
           >
             <img
               src="img/IMG_0458.jpg"
-              alt="Портрет Вероніки Ткачик"
+              alt="Portrait of Veronika Tkachyk"
               class="about__profile-img"
+              loading="lazy"
             />
           </div>
 
@@ -113,41 +150,48 @@
           >
             <p class="about__intro">
               Hey! 👋 I am a
-              <span class="text-accent"
-                >Junior Frontend Developer & Figma Designer</span
+              <span class="text-accent">
+                Junior Frontend Developer & Figma Designer </span
               >. I am passionate about creating clean, functional, and
               user-friendly web interfaces. Currently, I'm sharing my knowledge
               with others while continuing to grow as a professional.
             </p>
 
             <div class="about__info-grid">
-              <!-- Освіта -->
+              <!-- EDUCATION -->
               <div class="info-block">
                 <h3 class="info-block__title">
-                  <i class="fas fa-graduation-cap"></i> EDUCATION
+                  <i class="fas fa-graduation-cap"></i>
+                  EDUCATION
                 </h3>
+
                 <ul class="info-list">
                   <li>
                     <span class="info-list__date">2014 - 2023:</span>
                     Luhovskyi Family Gymnasium
                   </li>
+
                   <li>
                     <span class="info-list__date">2023 - 2025:</span>
                     Taras Horodetskyi Lyceum
                   </li>
+
                   <li>
                     <span class="info-list__date">2025 - Present:</span>
-                    West Ukrainian National University <br />
+                    West Ukrainian National University
+                    <br />
                     <small>(Specialty: Computer Science)</small>
                   </li>
                 </ul>
               </div>
 
-              <!-- Досвід роботи -->
+              <!-- EXPERIENCE -->
               <div class="info-block">
                 <h3 class="info-block__title">
-                  <i class="fas fa-briefcase"></i> EXPERIENCE
+                  <i class="fas fa-briefcase"></i>
+                  EXPERIENCE
                 </h3>
+
                 <ul class="info-list">
                   <li>
                     <span class="info-list__date">2025 - Present:</span>
@@ -156,22 +200,27 @@
                 </ul>
               </div>
 
-              <!-- Мови -->
+              <!-- LANGUAGES -->
               <div class="info-block info-block--languages">
                 <h3 class="info-block__title">
-                  <i class="fas fa-language"></i> LANGUAGES
+                  <i class="fas fa-language"></i>
+                  LANGUAGES
                 </h3>
+
                 <div class="languages">
                   <div class="lang-item">
                     <span class="lang-item__name">Ukrainian:</span>
                     <span class="lang-item__level">Native</span>
+
                     <div class="lang-bar">
                       <div class="lang-bar__fill" style="width: 100%"></div>
                     </div>
                   </div>
+
                   <div class="lang-item">
                     <span class="lang-item__name">English:</span>
                     <span class="lang-item__level">B1</span>
+
                     <div class="lang-bar">
                       <div class="lang-bar__fill" style="width: 55%"></div>
                     </div>
@@ -183,50 +232,77 @@
         </div>
       </section>
 
-      <!-- Skills Section -->
+      <!-- SKILLS SECTION -->
       <section id="skills" class="skills container">
         <h2 class="section-title" data-aos="fade-up">SKILLS</h2>
 
-        <!-- Frontend -->
+        <!-- FRONTEND -->
         <div class="skills__category" data-aos="fade-up">
           <h3 class="skills__category-label">FRONTEND</h3>
+
           <div class="skills__items">
             <div class="skill-item">
               <div class="skill-item__card">
                 <i class="devicon-html5-plain colored"></i>
               </div>
-              <span class="skill-item__name">HTML</span>
+              <span class="skill-item__name">HTML5</span>
             </div>
+
             <div class="skill-item">
               <div class="skill-item__card">
                 <i class="devicon-css3-plain colored"></i>
               </div>
-              <span class="skill-item__name">CSS</span>
+              <span class="skill-item__name">CSS3</span>
             </div>
+
             <div class="skill-item">
               <div class="skill-item__card">
                 <i class="devicon-javascript-plain colored"></i>
               </div>
               <span class="skill-item__name">JavaScript</span>
             </div>
+
             <div class="skill-item">
               <div class="skill-item__card">
                 <i class="devicon-react-original colored"></i>
               </div>
               <span class="skill-item__name">React</span>
             </div>
+
             <div class="skill-item">
               <div class="skill-item__card">
                 <i class="devicon-tailwindcss-original colored"></i>
               </div>
-              <span class="skill-item__name">Tailwind</span>
+              <span class="skill-item__name">Tailwind CSS</span>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-item__card">
+                <i class="devicon-sass-original colored"></i>
+              </div>
+              <span class="skill-item__name">SCSS / Sass</span>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-item__card">
+                <i class="devicon-jquery-plain colored"></i>
+              </div>
+              <span class="skill-item__name">jQuery</span>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-item__card">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+              </div>
+              <span class="skill-item__name">Responsive Design</span>
             </div>
           </div>
         </div>
 
-        <!-- Backend -->
+        <!-- BACKEND -->
         <div class="skills__category" data-aos="fade-up" data-aos-delay="100">
           <h3 class="skills__category-label">BACKEND</h3>
+
           <div class="skills__items">
             <div class="skill-item">
               <div class="skill-item__card">
@@ -234,12 +310,14 @@
               </div>
               <span class="skill-item__name">Python</span>
             </div>
+
             <div class="skill-item">
               <div class="skill-item__card">
                 <i class="devicon-nodejs-plain colored"></i>
               </div>
               <span class="skill-item__name">Node.js</span>
             </div>
+
             <div class="skill-item">
               <div class="skill-item__card">
                 <i class="devicon-postgresql-plain colored"></i>
@@ -249,9 +327,10 @@
           </div>
         </div>
 
-        <!-- Tools -->
+        <!-- TOOLS -->
         <div class="skills__category" data-aos="fade-up" data-aos-delay="200">
           <h3 class="skills__category-label">TOOLS</h3>
+
           <div class="skills__items">
             <div class="skill-item">
               <div class="skill-item__card">
@@ -259,17 +338,32 @@
               </div>
               <span class="skill-item__name">Figma</span>
             </div>
+
             <div class="skill-item">
               <div class="skill-item__card">
                 <i class="devicon-git-plain colored"></i>
               </div>
               <span class="skill-item__name">Git</span>
             </div>
+
+            <div class="skill-item">
+              <div class="skill-item__card">
+                <i class="devicon-github-original"></i>
+              </div>
+              <span class="skill-item__name">GitHub</span>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-item__card">
+                <i class="devicon-vercel-original"></i>
+              </div>
+              <span class="skill-item__name">Vercel</span>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- Portfolio Section (Скорочено, заповнюється через JS) -->
+      <!-- PORTFOLIO SECTION -->
       <section id="portfolio" class="portfolio container">
         <h2 class="section-title" data-aos="fade-up">FEATURED PROJECTS</h2>
 
@@ -279,7 +373,7 @@
           <a
             href="https://github.com/VeronikaTkacik"
             target="_blank"
-            rel="noopener"
+            rel="noopener noreferrer"
             class="action-btn action-btn--github"
           >
             <span>See more on GitHub</span>
@@ -289,16 +383,17 @@
       </section>
     </main>
 
-    <!-- Footer / Contacts Section -->
+    <!-- FOOTER -->
     <footer id="contacts" class="footer">
       <div class="container footer__container">
         <div class="footer__left" data-aos="fade-up" data-aos-delay="100">
           <h2 class="footer__title">
             GET IN TOUCH<span class="footer__dot">.</span>
           </h2>
+
           <p class="footer__desc">
             Have an interesting project in mind or need help crafting modern web
-            interfaces? Let’s connect and create something impactful together.
+            interfaces? Let's connect and create something impactful together.
           </p>
 
           <div class="footer__contacts">
@@ -309,9 +404,19 @@
               <i class="fa-regular fa-envelope"></i>
               <span>tkacikveronika797@gmail.com</span>
             </a>
+
             <a href="tel:+380982584221" class="footer__contact-link">
               <i class="fa-solid fa-phone"></i>
               <span>+380 98 258 42 21</span>
+            </a>
+
+            <a
+              href="cv/Veronika_Tkachyk_CV.pdf"
+              class="footer__contact-link"
+              download="Veronika_Tkachyk_CV.pdf"
+            >
+              <i class="fa-solid fa-file-arrow-down"></i>
+              <span>Download my CV</span>
             </a>
           </div>
         </div>
@@ -321,25 +426,27 @@
             <a
               href="https://github.com/VeronikaTkacik"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
               aria-label="GitHub"
               class="footer__social-btn"
             >
               <i class="fa-brands fa-github"></i>
             </a>
+
             <a
               href="https://t.me/tkach4k_v"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
               aria-label="Telegram"
               class="footer__social-btn"
             >
               <i class="fa-brands fa-telegram"></i>
             </a>
+
             <a
               href="https://instagram.com/tkachikveronika"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
               aria-label="Instagram"
               class="footer__social-btn"
             >
@@ -348,9 +455,17 @@
           </div>
 
           <ul class="footer__nav">
-            <li><a href="#about" class="footer__nav-link">About Me</a></li>
-            <li><a href="#skills" class="footer__nav-link">Skills</a></li>
-            <li><a href="#portfolio" class="footer__nav-link">Portfolio</a></li>
+            <li>
+              <a href="#about" class="footer__nav-link">About Me</a>
+            </li>
+
+            <li>
+              <a href="#skills" class="footer__nav-link">Skills</a>
+            </li>
+
+            <li>
+              <a href="#portfolio" class="footer__nav-link">Portfolio</a>
+            </li>
           </ul>
         </div>
       </div>
@@ -360,11 +475,13 @@
       </div>
     </footer>
 
-    <!-- AOS JS Library -->
+    <!-- AOS -->
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <!-- Файл з даними проєктів -->
+
+    <!-- Projects data -->
     <script src="projects.js"></script>
-    <!-- Основний скрипт -->
+
+    <!-- Main JavaScript -->
     <script src="script.js"></script>
   </body>
 </html>
